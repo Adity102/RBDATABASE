@@ -1,0 +1,12 @@
+- [x] Advanced "Unique" UI/UX with Picasso
+    - [x] Add Picasso to `libs.versions.toml` and `build.gradle.kts`
+    - [x] Update `User` entity with `avatarUrl`
+    - [x] Update `AppDatabase` with initial avatars
+    - [x] Create modern drawables (gradient header, search bar)
+    - [x] Redesign `activity_main.xml` (Header, Search, FAB)
+    - [x] Redesign `item_user.xml` (Circular Avatars, Typography)
+    - [x] Update `UserAdapter` with Picasso integration
+    - [x] Update `MainActivity` and add Internet permission
+- [x] Verification
+    - [x] Gradle Sync
+    - [x] Build and Run

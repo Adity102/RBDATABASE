@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary_indigo">#3F51B5</color>
+    <color name="primary_cyan">#00BCD4</color>
+    <color name="surface_variant">#F5F5F7</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="gradient_start">#667eea</color>
+    <color name="gradient_end">#764ba2</color>
+
+    <!-- Premium Vibrant Colors -->
+    <color name="vibrant_blue">#00D2FF</color>
+    <color name="vibrant_purple">#928DFF</color>
+    <color name="premium_gold">#FFD700</color>
+    <color name="premium_dark">#1A1A2E</color>
+
+    <!-- Avatar Colors (Premium Vibrant) -->
+    <color name="avatar_1">#FF512F</color>
+    <color name="avatar_2">#F09819</color>
+    <color name="avatar_3">#FF0099</color>
+    <color name="avatar_4">#4E54C8</color>
+    <color name="avatar_5">#00B4DB</color>
+    <color name="avatar_6">#00F260</color>
+    <color name="avatar_7">#8E2DE2</color>
+    <color name="avatar_8">#764BA2</color>
+    <color name="avatar_9">#f06292</color>
+    <color name="avatar_10">#4db6ac</color>
+</resources>

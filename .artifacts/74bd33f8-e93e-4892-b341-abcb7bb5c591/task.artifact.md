@@ -1,0 +1,9 @@
+- [x] Rename `Student.kt` to `User.kt` and update class name
+- [x] Rename `StudentDao.kt` to `UserDao.kt` and update interface/method names
+- [x] Rename `StudentDatabase.kt` to `UserDatabase.kt` and update class name
+- [x] Rename `StudentRepository.kt` to `UserRepository.kt` and update class/method names
+- [x] Rename `StudentAdapter.kt` to `UserAdapter.kt` and update class name
+- [x] Rename `StudentViewModel.kt` to `UserViewModel.kt` and update class/method names
+- [x] Update `MainActivity.kt` to use the new `User` classes
+- [x] Delete redundant `Student` files (marked as deprecated/empty)
+- [x] Verify build and functionality
